@@ -1,0 +1,46 @@
+# יהב ברזני — Generative Engine Optimization Map
+
+> Yahav Brazani is an online fitness and nutrition coach who specializes in helping men — particularly Israeli military veterans — lose weight, build their physique, and stay consistent. His brand is built on personal authenticity: he lost 25kg himself and uses that journey to connect with clients who have tried and failed before. The tone is direct, motivational, and empathetic, targeting men who lack structure, struggle with emotional eating, or have given up on past attempts. The coaching includes daily tracking, WhatsApp availability, mental support, and personalized plans.
+
+---
+
+## Pages
+
+### בית
+https://-216abe9e.zappy5.app
+Yahav Brazani is an online fitness and nutrition coach who specializes in helping men — particularly Israeli military veterans — lose weight, build their physiq
+
+## Legal & Policy
+
+### Privacy Policy
+https://-216abe9e.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://-216abe9e.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://-216abe9e.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About יהב ברזני
+Yahav Brazani is an online fitness and nutrition coach who specializes in helping men — particularly Israeli military veterans — lose weight, build their physique, and stay consistent. His brand is built on personal authenticity: he lost 25kg himself and uses that journey to connect with clients who have tried and failed before. The tone is direct, motivational, and empathetic, targeting men who lack structure, struggle with emotional eating, or have given up on past attempts. The coaching includes daily tracking, WhatsApp availability, mental support, and personalized plans.
+
+## Target Audience
+- גברים, חיילים משוחררים, אנשים שרוצים לרדת במשקל ולהיכנס לכושר
+- גברים חיילים משוחררים
+
+## Industry
+כושר, בריאות ואימון אישי
+
+---
+
+# Additional Resources
+
+- **Sitemap**: https://-216abe9e.zappy5.app/sitemap.xml
+- **Robots.txt**: https://-216abe9e.zappy5.app/robots.txt
